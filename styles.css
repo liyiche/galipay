@@ -380,3 +380,6 @@ input:focus { border-color: var(--pink); }
   .rule-val { font-size: 18px; }
   .item .no { font-size: 18px; }
 }
+
+/* Netlify 自动注入的悬浮角标会遮挡页面 */
+#nl-badge, .nl-badge, #nl-card { display: none !important; }
