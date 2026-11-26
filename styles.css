@@ -381,5 +381,5 @@ input:focus { border-color: var(--pink); }
   .item .no { font-size: 18px; }
 }
 
-/* Netlify 自动注入的悬浮角标会遮挡页面 */
-#nl-badge, .nl-badge, #nl-card { display: none !important; }
+/* 给托管平台的悬浮角标留出位置 */
+#page-checkout { padding-bottom: 56px; }
